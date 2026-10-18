@@ -1,5 +1,3 @@
-# 🏗️ Canyon Framework — Installation & Configuration Guide
-
 ## Table of Contents
 
 1. [Prerequisites](#prerequisites)
